@@ -1,0 +1,8 @@
+
+{
+  "name": "Fapet UNIPA Website",
+  "description": "Website resmi Fakultas Peternakan Universitas Papua dengan integrasi AI Assistant untuk informasi akademik.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
